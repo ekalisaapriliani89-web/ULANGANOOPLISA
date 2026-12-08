@@ -1,0 +1,10 @@
+{
+    "name": "klinik/ekalisa-paket4",
+    "description": "Aplikasi Klinikekalisa Paket 4 - PHP Native OOP",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        }
+    }
+}
